@@ -1,0 +1,16 @@
+# Generated tabs (except example)
+tab*.html
+!example-tab.html
+
+# Original MIDI files (except example)
+the-stars.mid
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
